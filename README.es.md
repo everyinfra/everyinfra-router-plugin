@@ -30,7 +30,7 @@
 [Configuración](docs/setup.md) · [Flujo de trabajo](docs/workflow.md) · [Prompts](examples/prompts.md) · [Referencia de capacidades](docs/reference.md) · [Documentación de la API](https://api.everyinfra.com/docs) <sub>(en inglés)</sub>
 
 > **Actualización (2026-10-09):** se retiraron las dos herramientas de limpieza de datos. Para limpiar, clasificar,
-> extraer o resumir los datos que recopilas, usa la [API de IA](https://everyinfra.com/en/products/ai):
+> extraer o resumir los datos que recopilas, usa la [API de IA](https://everyinfra.com/en/market/ai?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-router-plugin&utm_content=intro):
 > `POST /api/v1/chat/completions`, compatible con OpenAI, también disponible como la herramienta MCP
 > `everyinfra_chat`. Es gratuita para las cuentas que han recargado saldo, con límites por minuto que dependen
 > del total recargado.

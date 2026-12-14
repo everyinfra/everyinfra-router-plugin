@@ -29,7 +29,7 @@
 
 [安装配置](docs/setup.md) · [工作流程](docs/workflow.md) · [提示词示例](examples/prompts.md) · [能力与来源](docs/reference.md) · [API 文档](https://api.everyinfra.com/docs)
 
-> **更新（2026-10-09）：**数据清洗工具已下线。要清洗、分类、抽取或总结采集到的数据，请用 [AI 接口](https://everyinfra.com/products/ai)：兼容 OpenAI 的 `POST /api/v1/chat/completions`，MCP 里是 `everyinfra_chat`，充值过的账户免费调用，按累计充值分档限速。
+> **更新（2026-10-09）：**数据清洗工具已下线。要清洗、分类、抽取或总结采集到的数据，请用 [AI 接口](https://everyinfra.com/market/ai?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-router-plugin&utm_content=intro)：兼容 OpenAI 的 `POST /api/v1/chat/completions`，MCP 里是 `everyinfra_chat`，充值过的账户免费调用，按累计充值分档限速。
 
 客户知道自己想完成什么，却未必知道该调用哪条产品线。Router 把采集、检索、文本处理和对外动作拆开，先选对能力，再检查运行时目录、权限与费用边界。
 
@@ -71,6 +71,6 @@ python3 scripts/validate.py
 
 上述命令只做本地包结构、文档链接、元数据与示例校验，不产生付费调用。更具体的能力限制、错误处理和结果标准见[英文说明](README.md)与[工作流程](docs/workflow.md)。
 
-GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com)，许可证为 [Apache-2.0](LICENSE)。
+GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-router-plugin&utm_content=sec4)，许可证为 [Apache-2.0](LICENSE)。
 
 **文本处理走哪里？** Router 把清洗、打标、抽取和总结交给 AI 接口（`everyinfra_chat` / `POST /api/v1/chat/completions`），充值过的账户免费调用，按累计充值分档限速；付费数据调用、验证码求解和对外动作仍需明确授权。
