@@ -13,7 +13,7 @@ cleanup tools were retired on 2026-10-09.
 ## Execution contract
 
 1. Describe the requested result, destination and permitted side effects.
-2. Map each operation to a product: EveryData for structured public data, EverySearch for web retrieval, EveryAI for text processing, EverySolve for authorized challenges, EveryMail for email, EveryNumber for numbers, or EveryProxy for traffic.
+2. Map each operation to a product: EveryData for structured public data, EverySearch for web retrieval, EveryAI for text processing, EveryMail for email, or EveryProxy for traffic.
 3. Use live MCP discovery for the four MCP-enabled products; inspect the free REST catalog for the other three.
 4. Present the smallest execution plan, with required parameters and separate approval points.
 5. Execute only authorized operations and report results, billing evidence and unfinished external actions separately.

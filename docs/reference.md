@@ -1,6 +1,6 @@
 # EveryInfra Router: capability reference and evidence
 
-EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, authorized captcha, email, phone-number or proxy workflows, then checks the applicable MCP or REST contract before execution.
+EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, email or proxy workflows, then checks the applicable MCP or REST contract before execution.
 
 ## Identity
 
@@ -9,7 +9,7 @@ EveryInfra Router is a standalone agent skill for selecting the right EveryInfra
 - Source repository: [everyinfra/everyinfra-router-plugin](https://github.com/everyinfra/everyinfra-router-plugin).
 - Plugin identifier: `everyinfra-router`. Skill identifier: `everyinfra`.
 - Package type: one standalone agent skill, not a separate API server or account permission boundary.
-- Interface used by the skill: `mixed`. Mail, Number and Proxy workflows remain REST-only in these packages.
+- Interface used by the skill: `mixed`. Mail and Proxy workflows remain REST-only in these packages.
 
 ## Task and result
 

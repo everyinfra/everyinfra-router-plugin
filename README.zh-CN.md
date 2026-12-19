@@ -46,7 +46,7 @@ codex plugin marketplace add .
 codex plugin add everyinfra-router@everyinfra-router-plugin
 ```
 
-服务连接、密钥和产品 scope 是独立前提；不要把“安装成功”理解为“生产 API 已测试”。多个独立插件复用同一个已批准的 MCP 连接，不重复登记服务；邮件、号码与代理仍使用 REST。
+服务连接、密钥和产品 scope 是独立前提；不要把“安装成功”理解为“生产 API 已测试”。多个独立插件复用同一个已批准的 MCP 连接，不重复登记服务；邮件与代理仍使用 REST。
 
 ## 实际流程
 
@@ -73,4 +73,4 @@ python3 scripts/validate.py
 
 GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-router-plugin&utm_content=sec4)，许可证为 [Apache-2.0](LICENSE)。
 
-**文本处理走哪里？** Router 把清洗、打标、抽取和总结交给 AI 接口（`everyinfra_chat` / `POST /api/v1/chat/completions`），充值过的账户免费调用，按累计充值分档限速；付费数据调用、验证码求解和对外动作仍需明确授权。
+**文本处理走哪里？** Router 把清洗、打标、抽取和总结交给 AI 接口（`everyinfra_chat` / `POST /api/v1/chat/completions`），充值过的账户免费调用，按累计充值分档限速；付费数据调用和对外动作仍需明确授权。

@@ -5,7 +5,7 @@
   "plugin": "everyinfra-router",
   "skill": "everyinfra",
   "displayName": "EveryInfra Router",
-  "description": "EveryInfra API router for data, search, AI, captcha, email, number and proxy workflows with live discovery.",
+  "description": "EveryInfra API router for data, search, AI, email and proxy workflows with live discovery.",
   "homepage": "https://everyinfra.com",
   "topics": [
     "everyinfra",
@@ -30,5 +30,5 @@
     "path": "plugins/everyinfra/skills/everyinfra/SKILL.md",
     "sha256": "bfe802600262f9834bf91832cf590fc6c1a9ab2b9d298460195e8a5038af1ca5"
   },
-  "definition": "EveryInfra Router selects among structured data, search, AI, captcha, email, number and proxy workflows, then checks the live MCP or REST contract before execution."
+  "definition": "EveryInfra Router selects among structured data, search, AI, email and proxy workflows, then checks the live MCP or REST contract before execution."
 }

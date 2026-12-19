@@ -1,7 +1,7 @@
 {
   "name": "everyinfra-router",
   "version": "0.3.0",
-  "description": "EveryInfra API router for data, search, AI, captcha, email, number and proxy workflows with live discovery.",
+  "description": "EveryInfra API router for data, search, AI, email and proxy workflows with live discovery.",
   "author": {
     "name": "EveryInfra",
     "url": "https://everyinfra.com"
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "EveryInfra Router",
     "shortDescription": "Route data, search, AI and agent infrastructure APIs",
-    "longDescription": "EveryInfra Router selects among structured data, web search, AI, authorized captcha, email, phone-number and proxy workflows, then checks the live MCP or REST contract before execution. It keeps discovery, account scopes and external actions separate.",
+    "longDescription": "EveryInfra Router selects among structured data, web search, AI, email and proxy workflows, then checks the live MCP or REST contract before execution. It keeps discovery, account scopes and external actions separate.",
     "developerName": "EveryInfra",
     "category": "Engineering",
     "capabilities": [

@@ -1,6 +1,6 @@
 # EveryInfra Router
 
-> EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, authorized captcha, email, phone-number or proxy workflows, then checks the applicable MCP or REST contract before execution.
+> EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, email or proxy workflows, then checks the applicable MCP or REST contract before execution.
 
 This is a documentation navigation index, not a ranking or model-ingestion guarantee.
 

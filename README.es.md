@@ -35,7 +35,7 @@
 > `everyinfra_chat`. Es gratuita para las cuentas que han recargado saldo, con límites por minuto que dependen
 > del total recargado.
 
-EveryInfra Router es una skill independiente para elegir la API de EveryInfra que corresponde. Relaciona el resultado que se pide con datos estructurados, búsqueda web, IA, CAPTCHA autorizados, correo, números de teléfono o proxies, y revisa el contrato MCP o REST aplicable antes de ejecutar nada.
+EveryInfra Router es una skill independiente para elegir la API de EveryInfra que corresponde. Relaciona el resultado que se pide con datos estructurados, búsqueda web, IA, correo o proxies, y revisa el contrato MCP o REST aplicable antes de ejecutar nada.
 
 Una petición como «recopila información pública y avisa a mi equipo» no es una sola operación: mezcla acceso a datos, investigación y un mensaje externo. El Router separa esas decisiones, elige el contrato de cada producto y señala dónde una llamada de pago o un envío necesitan aprobación.
 
@@ -67,7 +67,7 @@ Este primer prompt solo inspecciona o prepara. Revisa cualquier operación de pa
 ## Cómo funciona
 
 1. Describe el resultado pedido, el destino y los efectos externos permitidos.
-2. Asigna cada operación a un producto: EveryData para datos públicos estructurados, EverySearch para búsqueda web, EveryAI para procesar texto, EverySolve para desafíos autorizados, EveryMail para correo, EveryNumber para números y EveryProxy para tráfico.
+2. Asigna cada operación a un producto: EveryData para datos públicos estructurados, EverySearch para búsqueda web, EveryAI para procesar texto, EveryMail para correo y EveryProxy para tráfico.
 3. Usa el descubrimiento MCP en vivo para los cuatro productos con MCP y el catálogo REST gratuito para los otros tres.
 4. Presenta el plan de ejecución más pequeño, con los parámetros obligatorios y cada punto de aprobación por separado.
 5. Ejecuta solo lo autorizado e informa por separado de resultados, cobros y acciones externas pendientes.

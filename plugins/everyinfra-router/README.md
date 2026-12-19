@@ -1,6 +1,6 @@
 # EveryInfra Router plugin
 
-Route agent tasks to the right EveryInfra API: structured data, web search, AI, authorized captcha, email, numbers or proxies. Discovery before execution.
+Route agent tasks to the right EveryInfra API: structured data, web search, AI, email or proxies. Discovery before execution.
 
 This package contains only `everyinfra`. It is a skills-only plugin: configure the approved EveryInfra service connection in the host before using it. It does not install other skills, register a new MCP server or broaden API permissions.
 

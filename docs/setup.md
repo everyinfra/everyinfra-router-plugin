@@ -54,7 +54,7 @@ codex mcp add everyinfra --url https://api.everyinfra.com/mcp --bearer-token-env
 
 For Claude Code or Cursor, configure the same endpoint using that host's supported secret handling. Do not paste real keys into the repository, a chat, a command transcript or a URL. Confirm tool discovery before an authenticated or paid call. Missing tools or denied scopes are setup failures, not permission to expand access.
 
-REST operations use the base `https://api.everyinfra.com` and the `Authorization: Bearer` scheme with a key obtained from the agent's approved secret environment, not from task text. Keep request headers and credential values out of logs. Installing an MCP connection does not create Mail, Number or Proxy MCP tools: those product workflows remain REST-only here.
+REST operations use the base `https://api.everyinfra.com` and the `Authorization: Bearer` scheme with a key obtained from the agent's approved secret environment, not from task text. Keep request headers and credential values out of logs. Installing an MCP connection does not create Mail or Proxy MCP tools: those product workflows remain REST-only here.
 
 ## Readiness and first use
 

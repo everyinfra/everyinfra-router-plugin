@@ -35,7 +35,7 @@
 > `everyinfra_chat`. It is free for accounts that have topped up, with per-minute limits that follow
 > cumulative top-ups.
 
-EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, authorized captcha, email, phone-number or proxy workflows, then checks the applicable MCP or REST contract before execution.
+EveryInfra Router is a standalone agent skill for selecting the right EveryInfra infrastructure API. It maps a requested outcome to structured data, web search, AI, email or proxy workflows, then checks the applicable MCP or REST contract before execution.
 
 An agent request such as “collect public information and notify my team” is not one API operation. It mixes data access, research and an external message. EveryInfra Router separates these decisions, selects the relevant product contract and identifies the point where a paid call or an outgoing action needs approval.
 
@@ -69,7 +69,7 @@ This initial prompt is scoped to inspection or preparation. Review any paid oper
 ## How the workflow works
 
 1. Describe the requested result, destination and permitted side effects.
-2. Map each operation to a product: EveryData for structured public data, EverySearch for web retrieval, EveryAI for text processing, EverySolve for authorized challenges, EveryMail for email, EveryNumber for numbers, or EveryProxy for traffic.
+2. Map each operation to a product: EveryData for structured public data, EverySearch for web retrieval, EveryAI for text processing, EveryMail for email, or EveryProxy for traffic.
 3. Use live MCP discovery for the four MCP-enabled products; inspect the free REST catalog for the other three.
 4. Present the smallest execution plan, with required parameters and separate approval points.
 5. Execute only authorized operations and report results, billing evidence and unfinished external actions separately.
@@ -108,7 +108,7 @@ The skill reports the denied scope or configuration. It must not broaden permiss
 
 Router sends cleaning, labeling, extraction and summaries to the AI API (`everyinfra_chat` /
 `POST /api/v1/chat/completions`), free for accounts that have topped up with per-minute limits that
-follow cumulative top-ups, and keeps paid data calls, CAPTCHA solves and outgoing actions behind
+follow cumulative top-ups, and keeps paid data calls and outgoing actions behind
 explicit approval.
 
 ## Validate and contribute
