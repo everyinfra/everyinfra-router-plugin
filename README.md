@@ -119,10 +119,10 @@ python3 scripts/validate.py
 
 This offline check validates packaging, local documentation links, the single-skill boundary, metadata and fixtures. It does not send messages, allocate resources or verify a production account. [Contribution guidance](CONTRIBUTING.md) and [the release checklist](RELEASING.md) describe the remaining checks.
 
-Source publication, tagged releases, official marketplace acceptance and live service verification are separate milestones. Maintained by [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-router-plugin&utm_content=validate_and_contribute). Licensed under [Apache-2.0](LICENSE).
+Source publication, tagged releases, official marketplace acceptance and live service verification are separate milestones. Maintained by [EveryInfra](https://everyinfra.com/en/mcp-server?ref=d1-repo-router-b1). Licensed under [Apache-2.0](LICENSE).
 
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com/en/mcp-server?ref=d1-repo-router-b1)
 <!-- /company-info -->
