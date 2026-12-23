@@ -76,7 +76,7 @@ GitHub 源码公开不等于已在官方插件市场上架，也不代表 API �
 **文本处理走哪里？** Router 把清洗、打标、抽取和总结交给 AI 接口（`everyinfra_chat` / `POST /api/v1/chat/completions`），充值过的账户免费调用，按累计充值分档限速；付费数据调用和对外动作仍需明确授权。
 
 <!-- ecosystem-shelf -->
-## EveryInfra 官方开发者生态货架（138 平台 · 1,142 项结构化 API）
+## EveryInfra 官方开发者生态货架（156 平台 · 1,595 项结构化 API）
 
 - **官方云端 CLI**（免本地 Chrome/Cookie）：[`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli)（`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`）
 - **Dify Marketplace 官方插件**：[EveryInfra 官方插件](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
